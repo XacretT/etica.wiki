@@ -7,10 +7,12 @@ Currently, each block IS immutable with the exception of 3 fields: _timestamp_, 
 ### Block Structure
 `_id - INTEGER PRIMARY KEY ASC`
 
-`uid - TEXT UNIQUE`
+`uid - TEXT UNIQUE` user's id
 
-`ip - num`
+`ip - num` stores actual user's ip
 
-`port - num`
+`port - num` stores actual user's port
 
-`timestamp - timestring`
+`ttl - ?????, Игорь, прокомменть что здесь должно лежать, зачем и в каком типе.
+
+`timestamp - timestring` stores date and time of the last communication data update, not sure we do really need this
