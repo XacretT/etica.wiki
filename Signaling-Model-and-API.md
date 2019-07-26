@@ -5,8 +5,8 @@ To simplify the subsequent migration to the blockchain-like storage system I'm g
 Currently, each block IS immutable with the exception of 3 fields: _timestamp_, ip, port
 
 ### Block Structure
-* > _id - INTEGER PRIMARY KEY ASC
-* > uid - TEXT UNIQUE
-* > ip - num
-* > port - num
-* > timestamp - timestring
+`* _id - INTEGER PRIMARY KEY ASC`
+`* uid - TEXT UNIQUE`
+`* ip - num`
+`* port - num`
+`* timestamp - timestring`
