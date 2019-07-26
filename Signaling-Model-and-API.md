@@ -13,6 +13,6 @@ Currently, each block IS immutable with the exception of 3 fields: _timestamp_, 
 
 `port - num` stores actual user's port
 
-`ttl - ?????, Игорь, прокомменть что здесь должно лежать, зачем и в каком типе.
+`ttl - ?????` Игорь, прокомменть что здесь должно лежать, зачем и в каком типе.
 
 `timestamp - timestring` stores date and time of the last communication data update, not sure we do really need this
