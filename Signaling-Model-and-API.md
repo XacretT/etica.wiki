@@ -30,3 +30,7 @@ Params:
 Answer:
 * uid - generated on the server side
 * timestamp
+
+Example
+`http://e.xacrett.com:9113/add?&ip=127.0.0.1&port=6458`
+In this example we're assuming, that user is using external ip 127.0.0.1 and client have opened on the port 6458, that is forwarded by NAT
