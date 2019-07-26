@@ -16,3 +16,17 @@ Currently, each block IS immutable with the exception of 3 fields: _timestamp_, 
 `ttl - ?????` Игорь, прокомменть что здесь должно лежать, зачем и в каком типе.
 
 `timestamp - timestring` stores date and time of the last communication data update, not sure we do really need this
+
+## Api
+We're sticking with REST api over classical HTTP. We should think about getting in to HTTPS hell!
+
+### Add
+Used to create new user instance in the database
+
+Params:
+* ip
+* port
+
+Answer:
+* uid - generated on the server side
+* timestamp
