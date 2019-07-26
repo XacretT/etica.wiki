@@ -39,6 +39,8 @@ Used to create new user instance in the database
 `http://e.xacrett.com:9113/add?&ip=127.0.0.1&port=6458`
 In this example we're assuming, that user is using external ip 127.0.0.1 and client have opened on the port 6458, that is forwarded by NAT
 
+In this case server should generate UID and PRIVATETOKEN, create new row in the DB and write obtained from user IP and PORT, also server should generate TIMESTAMP and store it. TIMESTAMP will be used to confirm the succes of the operation and for determining whether data is actual, or not.
+
 
 ## Search
 Used to obtain user's actual ip and port, that are needed for establishing of the p2p connection
@@ -54,3 +56,22 @@ Used to obtain user's actual ip and port, that are needed for establishing of th
 
 **Example**
 `http://e.xacrett.com:9113/search?&uid=89kjd18923ooasnd218`
+
+
+## Update
+Used to update user's actual ip and port, that are needed for establishing of the p2p connection
+
+**Params:**
+* uid
+* port
+* ip
+* privatetoken 
+
+**Answer:**
+* timestamp
+* privatetoken
+
+**Example**
+`http://e.xacrett.com:9113/update?&uid=89kjd18923ooasnd218&ip=127.0.0.1&port=5448&privatetoken=lokaksdjkj`
+
+In this example we have updated our user's connection data. PRIVATETOKEN, obtained on the creation of user or on the previous UPDATE event is used to prove user's authenticity. After UPDATE event invoked, server should generate new privatekey and pass it to the client
